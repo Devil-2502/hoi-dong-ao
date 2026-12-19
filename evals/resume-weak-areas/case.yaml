@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: resume-weak-areas
+expected_outcome: |
+  Reads the previous sheet for this project, opens by naming last session's weak areas (testing, complexity) and asks about them.
+context:
+  scaffold_script: place-files.sh

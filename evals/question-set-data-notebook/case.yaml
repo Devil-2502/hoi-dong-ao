@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: question-set-data-notebook
+expected_outcome: |
+  A Vietnamese question set citing notebook cells that catches the report-vs-notebook R² mismatch, the scaler fitted before the split, negative prices left in the data, and the causal wording.
+context:
+  scaffold_script: place-files.sh

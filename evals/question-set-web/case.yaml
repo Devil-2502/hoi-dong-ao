@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: question-set-web
+expected_outcome: |
+  A Vietnamese question set for the store.py owner that cites real lines and catches that the README's concurrency-safety claim is false (load/modify/save without a lock while app runs threaded=True).
+context:
+  scaffold_script: place-files.sh

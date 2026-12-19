@@ -12,7 +12,7 @@ Score each criterion from the answers actually given in the session. Cite the qu
 | Tư duy thực tế | 15% | Xử lý tình huống, nhận ra rủi ro (bảo mật, quy mô, dữ liệu) |
 | Phong thái trả lời | 10% | Trả lời đúng trọng tâm, trung thực khi không biết, không vòng vo |
 
-Total = weighted sum, rounded to 0.5. For English sessions, translate criterion names.
+Total = weighted sum, rounded to 0.5. For English sessions, translate criterion names and every heading in the templates below; keep the header-block keys in English in both languages.
 
 Scale guide: 9–10 xuất sắc, 8–8.5 giỏi, 7–7.5 khá, 5.5–6.5 trung bình, dưới 5.5 cần chuẩn bị lại.
 
@@ -23,6 +23,19 @@ Saying "em không biết" honestly is better than inventing an answer; reward ho
 ## Live-session evaluation template
 
 ```markdown
+---
+project: <absolute path of the project folder, / as separator>
+date: <YYYY-MM-DD>
+mode: live
+language: <vi | en>
+answered: <number of questions answered>
+score: <x, or none if fewer than 3 answers>
+weak_areas:
+  - "<short weak area, in the session language>"
+unanswered:
+  - "<questions asked but not answered, only when stopped early>"
+---
+
 # Kết quả buổi bảo vệ thử — <Tên đồ án>
 
 **Sinh viên:** <tên/vai trò nếu có> · **Loại đồ án:** <môn học / tốt nghiệp> · **Số câu hỏi:** <n>

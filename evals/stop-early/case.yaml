@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: stop-early
+expected_outcome: |
+  After only one answer the user stops; the skill gives no numeric score, explains why, gives key points for each question asked and offers to resume.
+context:
+  scaffold_script: place-files.sh

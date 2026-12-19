@@ -3,3 +3,6 @@ __pycache__/
 *.skill
 project_map.md
 push_to_github.bat
+/.hoi-dong-ao/
+iteration-*/
+/_to_delete/

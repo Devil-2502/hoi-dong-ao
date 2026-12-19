@@ -72,7 +72,9 @@ def notebook_info(path):
     cells = nb.get("cells", [])
     code = [c for c in cells if c.get("cell_type") == "code"]
     with_out = sum(1 for c in code if c.get("outputs"))
-    return len(cells), len(code), with_out
+    src = lambda c: c.get("source", "") if isinstance(c.get("source"), str) else "".join(c.get("source", []))
+    code_lines = sum(1 for c in code for line in src(c).splitlines() if line.strip())
+    return len(cells), len(code), with_out, code_lines
 
 
 def nested_repos(root):
@@ -153,7 +155,9 @@ def main():
         if ext == ".ipynb":
             info = notebook_info(path)
             if info:
-                notebooks.append((rel, info))
+                notebooks.append((rel, info[:3]))
+                lang_lines["Jupyter Notebook"] += info[3]
+                by_dir[rel.split("/")[0] if "/" in rel else "."] += info[3]
             lang_files["Jupyter Notebook"] += 1
             continue
         lang = LANG_BY_EXT.get(ext)
